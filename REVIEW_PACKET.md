@@ -169,6 +169,11 @@ BP_LokaExit.Unlock()
 | MissionController step out of bounds          | Bounds check logs safely 
 | TrialTriggerRef not assigned                  | IsValid checks prevent crashes 
 
+
+#Proof
+# Demo Video
+https://drive.google.com/file/d/1yc7Npj3e90Jt_XoFmDSa13_4jS54Ais6/view?usp=sharing
+
 ---------------------------------------------------------------------------------------------------------------------------------
 
 # KNOWN LIMITATIONS
